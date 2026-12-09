@@ -40,6 +40,9 @@ runs:
         elif [[ $ARCH == "x86_64" && $OS == "Linux" ]]; then
           # Linux on AMD64 chipsets
           ARCH=amd64; OS=linux
+        elif [[ $ARCH == "aarch64" && $OS == "Linux" ]]; then
+          # Linux on ARM64 chipsets
+          ARCH=arm64; OS=linux
         else
           echo Unrecognized OS-Architecture combination:
           echo ARCH=$ARCH
